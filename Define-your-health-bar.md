@@ -3,9 +3,8 @@
 In BetterHealthBar/folder, you can find default health bar configuration.  
 
 # Configuration
-``` yaml
-
 ### example
+``` yaml
 default_healthbar:
   default: true #Whether to default
   applicable-types: [] #mob type to apply health bar. if empty, all entity will be targeted.
@@ -68,8 +67,6 @@ AngrySludge:
   - some_type
   healthbars:
   - some_healthbar
-  height: 0
-  blacklist: true
 ```
 
 And you can use that type to health bar.
