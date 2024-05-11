@@ -4,6 +4,8 @@ In BetterHealthBar/folder, you can find default health bar configuration.
 
 # Configuration
 ``` yaml
+
+### example
 default_healthbar:
   default: true #Whether to default
   applicable-types: [] #mob type to apply health bar. if empty, all entity will be targeted.
@@ -55,4 +57,24 @@ default_healthbar:
     - mob_effect_weaving
     - mob_effect_wind_charged
     - mob_effect_wither
+```
+
+### mob type?
+
+In your mob configuration, you can define your own type.
+``` yaml
+AngrySludge:
+  types: 
+  - some_type
+  healthbars:
+  - some_healthbar
+  height: 0
+  blacklist: true
+```
+
+And you can use that type to health bar.
+``` yaml
+default_healthbar:
+  applicable-types: 
+  - some-type #matched!
 ```
