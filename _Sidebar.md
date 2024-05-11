@@ -6,3 +6,4 @@
 
 # Configuration
 - [Step1. Define your image](https://github.com/toxicity188/BetterHealthBar3/wiki/Define-your-image)
+- [Step2. Define your text](https://github.com/toxicity188/BetterHealthBar3/wiki/Define-your-text)
