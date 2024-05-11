@@ -1,4 +1,4 @@
-# Folder
+# Assets
 
 ![스크린샷 2024-05-11 201341](https://github.com/toxicity188/BetterHealthBar3/assets/114675706/0f36daac-45af-407d-bd6b-dcf148158314)  
 In BetterHealthBar/image folder, you can find default image configuration.
