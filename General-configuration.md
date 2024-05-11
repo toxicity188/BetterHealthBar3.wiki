@@ -27,5 +27,4 @@ shaders: #Core shaders file
     fsh: true
 plugin-version: 3.0-alpha-3 #Do not edit this.
 ```
-`
 Config likes this.
