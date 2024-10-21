@@ -26,6 +26,6 @@ shaders: #Core shaders file
     vsh: true
     fsh: true
 plugin-version: 3.0-alpha-3 #Do not edit this.
-use-core-shaders: true #If you want to use BetterHealthBar with shaderspack. set this to false.
+use-core-shaders: true #If you want to use BetterHealthBar with shaderspack, set this to false.
 ```
 Config likes this.
