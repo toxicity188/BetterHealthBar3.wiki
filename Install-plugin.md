@@ -6,3 +6,45 @@ Second, put it in your Bukkit/plugins folder.
 
 ![스크린샷 2024-05-11 195615](https://github.com/toxicity188/BetterHealthBar3/assets/114675706/b7148b7f-4bd0-4cb3-be6a-39a5125dda7b)  
 Done!
+
+
+# How to Use BetterHealthBar with BetterHud
+
+1. Adjust some options in the BetterHealthBar config.
+
+   ```
+   enable-self-host: false
+
+   shaders:
+     rendertype_text:
+       vsh: false
+       fsh: false
+   ```
+
+2. Configure additionally for each resourcepack management plugin.
+
+### Oraxen 2.0
+
+   ```
+   BetterHealthBar/config.yml
+   pack-type: zip
+   build-folder: Oraxen/pack/external_packs/bh3
+   ```
+
+   ```
+   Oraxen/settings.yml
+   Pack:
+     import:
+       external_packs: true
+   ```
+
+### ItemsAdder
+
+   ```
+   ItemsAdder/config.yml
+   resource-pack:
+     zip:
+       merge_other_plugins_resourcepacks_folders:
+       - BetterHealthBar/build
+       - BetterHud/build
+   ```
