@@ -1,4 +1,5 @@
-**It is not compatible with external features that use a shader core, such as BetterHealthBar3. (A notable example is MythicHUD)**
+**It is not compatible with external features that use a shader core, such as BetterHealthBar3.**
+**(A notable example is MythicHUD)**
 
 **This plugin requires a resource pack. If you lack the necessary knowledge, consider purchasing it.**
 ***
