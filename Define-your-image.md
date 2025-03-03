@@ -49,7 +49,6 @@ types: up, down, left, right, circle, reverse_circle
 
 they decrease in the direction shown in the photo below.
 
-![68747470733a2f2f692e696d6775722e636f6d2f52434b346a62712e706e67](https://github.com/toxicity188/BetterHealthBar3/assets/114675706/4af274c8-c812-41c5-8183-f718b8c265b1)  
 ![68747470733a2f2f692e696d6775722e636f6d2f793070794442362e706e67](https://github.com/toxicity188/BetterHealthBar3/assets/114675706/51d5a57f-9d30-45c1-8add-73aa56c48c54)  
 
 ### Sequence
