@@ -25,14 +25,11 @@ you can load the example.png file with the id named 'image_id' in the assets fol
 
 # type: listener
 ```
-health_bar:
+first:
   type: listener
-  file: "example.png"
-  split: 10
-  split-type: up
-  setting:
-    listener:
-      class: health
+  file: first.png
+  split-type: left
+  split: 25
 ```
 
 ## split
