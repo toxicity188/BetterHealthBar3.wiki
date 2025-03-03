@@ -14,3 +14,4 @@
 
 # Other Language
 - [Chinese (简体中文)](https://plugins.yizhan.wiki/ShortDoc/BetterHealthBar3/)
+This is not the official wiki
