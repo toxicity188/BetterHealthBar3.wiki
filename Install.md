@@ -22,4 +22,4 @@ If you are not using Nexo, the resource pack will be generated in the build-fold
 To make the shader visible to players while active, set `use-core-shaders` to `false`
 
 For better performance, it is recommended to keep it true.
-![](https://i.imgur.com/H8VPGPm.png)
+![](https://i.imgur.com/rkV82bO.png)
