@@ -21,7 +21,7 @@ SkeletalKnight:
   Damage: 8
   ...
 ```
-In this case, mobs should be entered as follows:
+In this case, `mobs` should be entered as follows:
 ```
 SkeletalKnight:
   types:
