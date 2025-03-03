@@ -8,7 +8,7 @@
 - [fonts](https://github.com/toxicity188/BetterHealthBar3/wiki/fonts)
 - [placeholders]
 - [conditions](https://github.com/toxicity188/BetterHealthBar3/wiki/conditions)
-- [layouts]
+- [layouts](https://github.com/toxicity188/BetterHealthBar3/wiki/layouts)
 - [healthbars]
 - [mobs]
 
