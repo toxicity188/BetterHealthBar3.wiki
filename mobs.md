@@ -51,7 +51,7 @@ AngrySludge:
 ```
 default_healthbar:
   applicable-types: 
-  - some-type #matched!
+  - some_type #matched!
 ```
 
 ## healthbars
