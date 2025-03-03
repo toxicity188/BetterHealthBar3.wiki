@@ -14,7 +14,6 @@
 
 
 # Configuration
-- [Step4. Define your health bar](https://github.com/toxicity188/BetterHealthBar3/wiki/Define-your-health-bar)
 - [Step5. Define your mob](https://github.com/toxicity188/BetterHealthBar3/wiki/Define-your-mob)
 
 # Other Language
