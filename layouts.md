@@ -81,3 +81,22 @@ default_layout:
           operation: "<"
 ```
 load the images you set in the [images](https://github.com/toxicity188/BetterHealthBar3/wiki/images) folder.
+## listener
+```
+default_layout:
+  images:
+    1:
+      image: listener
+      listener:
+        class: health
+```
+In images, you decide which element to link the configured images with.
+
+The types are listed in the features/placeholders section of the wiki.
+
+
+
+
+
+
+
