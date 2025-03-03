@@ -22,6 +22,7 @@ first:
   split-type: left
   split: 25
 ```
+The variable is fixed to the mob's health.
 
 ## split
 
