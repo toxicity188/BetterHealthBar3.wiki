@@ -9,7 +9,7 @@
 - [placeholders]
 - [conditions](https://github.com/toxicity188/BetterHealthBar3/wiki/conditions)
 - [layouts](https://github.com/toxicity188/BetterHealthBar3/wiki/layouts)
-- [healthbars]
+- [healthbars](https://github.com/toxicity188/BetterHealthBar3/wiki/healthbars)
 - [mobs]
 
 
