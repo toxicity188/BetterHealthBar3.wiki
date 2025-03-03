@@ -12,9 +12,5 @@
 - [healthbars](https://github.com/toxicity188/BetterHealthBar3/wiki/healthbars)
 - [mobs](https://github.com/toxicity188/BetterHealthBar3/wiki/mobs)
 
-
-# Configuration
-- [Step5. Define your mob](https://github.com/toxicity188/BetterHealthBar3/wiki/Define-your-mob)
-
 # Other Language
 - [Chinese (简体中文)](https://plugins.yizhan.wiki/ShortDoc/BetterHealthBar3/)
