@@ -29,6 +29,9 @@ resource-pack-obfuscation: false
 ```
 
 The options to check are as follows:
+### enable-self-host
+This will be updated in the future, but please make sure to set it to `false`
+
 ### look-degree
 Displays when within the field of view.
 
