@@ -11,5 +11,27 @@ It is primarily compatible with MythicMobs and automatically detects the height 
 
 The main features are as follows:
 
-* Asynchronous health bar creation
-![image](https://proxy.spigotmc.org/716623b231a1f48501a0f999cc0958fae2351ae5/68747470733a2f2f6769746875622e636f6d2f746f7869636974793138382f4265747465724865616c7468426172332f6173736574732f3131343637353730362f36346139366537612d303461632d346165322d623965302d396237316136326465303462)
+* Asynchronous Health Bar Creation
+
+This plugin implements a beautiful health bar with asynchronous rendering!
+![](https://i.imgur.com/7YdEuLQ.gif)
+
+* Sight Trace
+
+Supports a sight-trace system for improved accuracy.
+![](https://i.imgur.com/drhzRT9.gif)
+
+* Custom Core Shader
+
+Features a custom core shader that fixes Z-fighting issues!
+![](https://i.imgur.com/OMcqrZq.gif)
+
+* Stack System
+
+Supports a stack system, allowing compatibility with various mechanics like buffs.
+![](https://i.imgur.com/BBCpwr5.gif)
+
+* ModelEngine Support
+
+Fully compatible with ModelEngine, automatically detecting a mob's height.
+![](https://i.imgur.com/ibE3sP2.png)
