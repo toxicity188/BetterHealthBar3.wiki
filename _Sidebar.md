@@ -4,7 +4,7 @@
 - [Install](https://github.com/toxicity188/BetterHealthBar3/wiki/Install)
 
 # Features
-- [images]
+- [images](https://github.com/toxicity188/BetterHealthBar3/wiki/images)
 - [fonts]
 - [placeholders]
 - [conditions]
@@ -14,7 +14,6 @@
 
 
 # Configuration
-- [Step1. Define your image](https://github.com/toxicity188/BetterHealthBar3/wiki/Define-your-image)
 - [Step2. Define your text](https://github.com/toxicity188/BetterHealthBar3/wiki/Define-your-text)
 - [Step3. Define your layout](https://github.com/toxicity188/BetterHealthBar3/wiki/Define-your-layout)
 - [Step4. Define your health bar](https://github.com/toxicity188/BetterHealthBar3/wiki/Define-your-health-bar)
