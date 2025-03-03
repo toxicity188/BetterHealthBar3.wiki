@@ -14,12 +14,12 @@ default_healthbar:
     - mob_effect_absorption
 ```
 
-### default
+## default
 This is an option to set whether to use this health bar as the default.
 
 default: `false`
 
-### triggers
+## triggers
 This is an option to set the conditions under which the health bar will be displayed.
 ***
 empty: Does not trigger. It is used for special purposes, such as in APIs.
@@ -30,5 +30,5 @@ look: The health bar will be displayed when the target is within the player's li
 
 move: The health bar will be displayed when the target moves.
 
-### gropus
+## gropus
 It is used to group multiple layouts together.
