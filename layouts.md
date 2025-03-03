@@ -100,7 +100,7 @@ specifies the [font](https://github.com/toxicity188/BetterHealthBar3/wiki/fonts)
 
 font is named `example_font` if you follow the documentation.
 
-ex. `name: example_font`
+ex. `text: example_font`
 
 ## align
 this refers to how the text should be aligned.
