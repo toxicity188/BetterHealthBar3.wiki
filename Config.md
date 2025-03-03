@@ -57,6 +57,6 @@ shaders:
   text.fsh: true
 use-core-shaders: true
 ```
-To make the shader visible to players while active, set use-core-shaders to false.
+To make the shader visible to players while active, set `use-core-shaders` to `false`
 
 For better performance, it is recommended to keep it true.
