@@ -116,7 +116,7 @@ define the text to display.
 
 placeholders can be used, and can be mixed with plain text.
 
-ex. `pattern: "Lv. [mmocore_level]"`
+ex. `pattern: "name : [papi:player_name]"`
 
 ***
 and you can add color and text formatting.
