@@ -45,7 +45,7 @@ more you split, the more detail you can display, but it also increases the resou
 
 ## split-type
 
-types: up, down, left, right, circle, reverse_circle
+types: up, down, left, right
 
 they decrease in the direction shown in the photo below.
 
