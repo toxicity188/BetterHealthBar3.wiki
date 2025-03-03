@@ -94,9 +94,48 @@ In images, you decide which element to link the configured images with.
 
 The types are listed in the features/placeholders section of the wiki.
 
+# texts layout
+## text
+specifies the [font](https://github.com/toxicity188/BetterHealthBar3/wiki/fonts) to use.
 
+font is named `example_font` if you follow the documentation.
 
+ex. `name: example_font`
 
+## align
+this refers to how the text should be aligned.
 
+types: left, center, right
 
+ex. `align: center`
 
+![](https://i.imgur.com/SJZ1sBv.png)
+
+## pattern
+define the text to display.
+
+[PAPI](https://github.com/toxicity188/BetterHud/wiki/placeholders) can be used, and can be mixed with plain text.
+
+ex. `pattern: "Lv. [mmocore_level]"`
+
+***
+and you can add color and text formatting.
+
+color type : `<#hex>, <black>, <gold>, <gray>, <blue>, <green>, <aqua>, <red>, <yellow>, <white>`
+
+format type : `bold <b>, obfuscated <obf>`
+
+![](https://i.imgur.com/rBn9ONM.png)
+
+![](https://i.imgur.com/SEFS5XA.png)
+
+## outline
+whether or not to put a drop shadow on the text.
+
+if text is on top of an image, you can't show a drop shadow.
+
+however, if it has a higher layer value than the image, it will show.
+
+ex. `outline: true`
+
+![](https://i.imgur.com/z2YJjyX.png)
