@@ -1,5 +1,7 @@
 This plugin operates based on a resource pack, so related settings are required.
 
+Before starting, please set `enable-self-host` to `false`
+***
 Please check the following content in `BetterHealthBar/config.yml`:
 ```
 pack-type: folder  
