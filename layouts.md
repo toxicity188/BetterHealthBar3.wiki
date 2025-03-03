@@ -114,7 +114,7 @@ ex. `align: center`
 ## pattern
 define the text to display.
 
-[PAPI](https://github.com/toxicity188/BetterHud/wiki/placeholders) can be used, and can be mixed with plain text.
+placeholders can be used, and can be mixed with plain text.
 
 ex. `pattern: "Lv. [mmocore_level]"`
 
