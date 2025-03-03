@@ -15,7 +15,8 @@ build-folder: Nexo/pack/external_packs/betterhealthbar3
 ```
 If you are not using Nexo, the resource pack will be generated in the build-folder location. merge it manually.
 
-```
+
+***
 To make the shader visible to players while active, set `use-core-shaders` to `false`
 
 For better performance, it is recommended to keep it true.
