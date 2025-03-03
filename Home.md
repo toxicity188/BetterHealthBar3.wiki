@@ -18,7 +18,7 @@ This plugin implements a beautiful health bar with asynchronous rendering!
 
 Supports a sight-trace system for improved accuracy.
 ![](https://i.imgur.com/drhzRT9.gif)
-***
+
 ## Custom Core Shader
 
 Features a custom core shader that fixes Z-fighting issues!
