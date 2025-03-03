@@ -1,7 +1,7 @@
 **It is not compatible with external features that use a shader core, such as BetterHealthBar3. (A notable example is MythicHUD)**
 
 **This plugin requires a resource pack. If you lack the necessary knowledge, consider purchasing it.**
-
+***
 BetterHealthBar3 is a plugin that displays health bars above mobs.
 
 It is primarily compatible with MythicMobs and automatically detects the height of Model Engine models.
