@@ -5,28 +5,6 @@ this method can cause memory leaks depending on how the plugin providing the PAP
 
 typical example is javascript
 
-# sync PAPI
-
-need to define a placeholder.
-
-create a yml file in the placeholder folder and enter it as shown in the picture.
-
-works async when `async: true`
-
-```
-test:
-  variable: online
-  placeholder: "%server_online%"
-  update: 20
-  #async: true
-```
-
-![](https://i.imgur.com/e6cF0P0.png)
-
-(update is the update interval in ticks.)
-
-can then use it in the following format: "[string:online]"
-
 # async PAPI
 don't need to configure anything, just use "[papi:name]".
 
