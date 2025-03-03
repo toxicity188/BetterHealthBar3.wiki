@@ -1,0 +1,12 @@
+This plugin operates based on a resource pack, so related settings are required.
+
+Please check the following content in `BetterHealthBar/config.yml`:
+```
+pack-type: folder  
+build-folder: "BetterHealthBar/build"  
+```
+If you are using Nexo, set `pack-type` to `none`. This allows the pack to be automatically merged when reloading Nexo. If you do not want automatic merging, change `pack-type` to `zip` and set build-folder as follows:
+```
+build-folder: Nexo/pack/external_packs/betterhealthbar3  
+```
+If you are not using Nexo, the resource pack will be generated in the build-folder location. merge it manually.
