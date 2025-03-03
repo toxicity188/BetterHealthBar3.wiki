@@ -2,16 +2,16 @@
 
 **(A notable example is MythicHUD)**
 
-**This plugin requires a resource pack. If you lack the necessary knowledge, consider purchasing it.**
+**This plugin requires a resourcepack. If you lack the necessary knowledge, consider purchasing it.**
 ***
-BetterHealthBar3 is a plugin that displays health bars above mobs.
+BetterHealthBar3 is a plugin that displays healthbars above mobs.
 
-It is primarily compatible with MythicMobs and automatically detects the height of Model Engine models.
+It is primarily compatible with MythicMobs and automatically detects the height of ModelEngine models.
 
 
 The main features are as follows:
 
-## Asynchronous Health Bar Creation
+## Asynchronous HealthBar Creation
 
 This plugin implements a beautiful health bar with asynchronous rendering!
 ![](https://i.imgur.com/7YdEuLQ.gif)
