@@ -5,7 +5,7 @@
 
 # Features
 - [images](https://github.com/toxicity188/BetterHealthBar3/wiki/images)
-- [fonts]
+- [fonts](https://github.com/toxicity188/BetterHealthBar3/wiki/fonts)
 - [placeholders]
 - [conditions]
 - [layouts]
