@@ -63,3 +63,21 @@ ex.
 `x: 10`
 
 `y: -10`
+
+# images layout
+```
+default_layout:
+  images:
+    1:
+      image: single
+    3:
+      image: listener
+      listener:
+        class: health
+      conditions:
+        1:
+          first: health_percentage
+          second: 0.33
+          operation: "<"
+```
+load the images you set in the [images](https://github.com/toxicity188/BetterHealthBar3/wiki/images) folder.
