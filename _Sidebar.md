@@ -1,6 +1,16 @@
 # Home
 - [Home](https://github.com/toxicity188/BetterHealthBar3/wiki)
-- [Config]()
+- [Config]
+
+# Tutorial
+- [Install](https://github.com/toxicity188/BetterHealthBar3/wiki/Install-plugin)
+
+# Features
+- [images]
+- [fonts]
+- [layouts]
+- [healthbars]
+- [mobs]
 
 # Tutorial
 - [Step1. Install plugin](https://github.com/toxicity188/BetterHealthBar3/wiki/Install-plugin)
