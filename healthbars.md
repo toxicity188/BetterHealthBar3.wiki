@@ -32,3 +32,23 @@ move: The healthbar will be displayed when the target moves.
 
 ## gropus
 It is used to group multiple layouts together.
+
+## applicable-types
+This is a type defined by BetterHealthBar itself.
+
+The health bar will only be displayed for types defined in the mobs functionality.
+
+[mobs]
+```
+AngrySludge:
+  types: 
+  - some_type
+  healthbars:
+  - some_healthbar
+```
+[healthbars]
+```
+default_healthbar:
+  applicable-types: 
+  - some-type #matched!
+```
