@@ -13,6 +13,6 @@
 - [mobs](https://github.com/toxicity188/BetterHealthBar3/wiki/mobs)
 
 # Other Language
-- [Chinese (简体中文)](https://plugins.yizhan.wiki/ShortDoc/BetterHealthBar3/)
-
 This is not the official wiki
+
+- [Chinese (简体中文)](https://plugins.yizhan.wiki/ShortDoc/BetterHealthBar3/)
