@@ -22,7 +22,7 @@ first:
   split-type: left
   split: 25
 ```
-The variable is fixed to the mob's health.
+The subject of the listener is set in the layout.
 
 ## split
 
