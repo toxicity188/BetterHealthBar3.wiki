@@ -10,7 +10,7 @@
 - [conditions](https://github.com/toxicity188/BetterHealthBar3/wiki/conditions)
 - [layouts](https://github.com/toxicity188/BetterHealthBar3/wiki/layouts)
 - [healthbars](https://github.com/toxicity188/BetterHealthBar3/wiki/healthbars)
-- [mobs]
+- [mobs](https://github.com/toxicity188/BetterHealthBar3/wiki/mobs)
 
 
 # Configuration
