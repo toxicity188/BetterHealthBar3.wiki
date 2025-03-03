@@ -43,8 +43,8 @@ Defines the maximum distance at which the healthbar is visible.
 pack-type: folder #folder, zip, none
 build-folder: "BetterHealthBar/build"
 ```
-If you are using Nexo, set pack-type to `none`. This allows the pack to be automatically merged when reloading Nexo.
-If you do not want automatic merging, change pack-type to `zip` and set build-folder as follows:
+If you are using Nexo, set `pack-type` to `none`. This allows the pack to be automatically merged when reloading Nexo.
+If you do not want automatic merging, change `pack-type` to `zip` and set build-folder as follows:
 ```
 build-folder: Nexo/pack/external_packs/betterhealthbar3  
 ```
