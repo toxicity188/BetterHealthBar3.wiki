@@ -9,6 +9,8 @@
 # Features
 - [images]
 - [fonts]
+- [placeholders]
+- [conditions]
 - [layouts]
 - [healthbars]
 - [mobs]
