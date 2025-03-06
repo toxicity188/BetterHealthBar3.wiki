@@ -128,14 +128,3 @@ format type : `bold <b>, obfuscated <obf>`
 ![](https://i.imgur.com/rBn9ONM.png)
 
 ![](https://i.imgur.com/SEFS5XA.png)
-
-## outline
-whether or not to put a drop shadow on the text.
-
-if text is on top of an image, you can't show a drop shadow.
-
-however, if it has a higher layer value than the image, it will show.
-
-ex. `outline: true`
-
-![](https://i.imgur.com/z2YJjyX.png)
